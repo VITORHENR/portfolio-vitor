@@ -1,0 +1,7 @@
+echo "# portfólio-vitor" >> README.md
+itinerário inicial
+git adicionar README.md
+git commit - m "primeiro commit"
+git branch -M principal
+git remote add origin https://github.com/VITORHENR/portfolio-vitor.git
+git push - u origem main
